@@ -1,0 +1,1 @@
+###Here you can find a list for all the bug fixes for Nemo Bot.
